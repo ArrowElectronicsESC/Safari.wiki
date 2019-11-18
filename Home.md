@@ -1,5 +1,6 @@
 # Welcome to the Arrow Safari wiki. </p>
-*Note: The information contained herein is for internal use only by Arrow employees.*
+Note: The information contained herein is for internal use only by Arrow employees.
+For the public-facing site click [here](https://github.com/ArrowElectronics/arrow-safari/wiki)
 
 Note 2: these pages are still in development; however you may be able to find some useful information here. If not feel free to send an email to pbelleau@arrow.com.
 
