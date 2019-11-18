@@ -1,4 +1,5 @@
-Welcome to the Arrow Safari wiki. The information contained herein is for internal use only by Arrow employees.
+Welcome to the Arrow Safari wiki. 
+*Note: The information contained herein is for internal use only by Arrow employees.*
 
 Note: these pages are still in development; however you may be able to find some useful information here. If not feel free to send an email to pbelleau@arrow.com.
 
