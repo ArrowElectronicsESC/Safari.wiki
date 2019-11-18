@@ -1,7 +1,7 @@
-Welcome to the Arrow Safari wiki. 
+# Welcome to the Arrow Safari wiki. </p>
 *Note: The information contained herein is for internal use only by Arrow employees.*
 
-Note: these pages are still in development; however you may be able to find some useful information here. If not feel free to send an email to pbelleau@arrow.com.
+Note 2: these pages are still in development; however you may be able to find some useful information here. If not feel free to send an email to pbelleau@arrow.com.
 
 To access desired pages click below or links to the right
 ## [Safari Board](https://github.com/ArrowElectronics/arrow-safari/wiki/Safari-Board)
